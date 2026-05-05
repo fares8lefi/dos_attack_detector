@@ -1,0 +1,39 @@
+{
+  "features": [
+    "status",
+    "attempts_last_60s",
+    "distinct_users_last_60s",
+    "time_between_attempts",
+    "username_suspicious",
+    "ip_is_private",
+    "hour",
+    "is_night"
+  ],
+  "suspicious_users": [
+    "admin",
+    "root",
+    "administrator",
+    "sa",
+    "test",
+    "guest",
+    "oracle",
+    "postgres",
+    "mysql",
+    "ubuntu",
+    "pi",
+    "support",
+    "backup",
+    "deploy",
+    "nagios"
+  ],
+  "accuracy": 0.8405,
+  "roc_auc": 0.8683,
+  "threshold": 0.5,
+  "version": "3.0",
+  "attack_types": [
+    "A1: brute-force single account (attempts\u2191, time\u2193, distinct=1)",
+    "A2: brute-force multi-account (distinct\u2191)",
+    "A3: credential stuffing slow (attempts moderate, time moderate)",
+    "A4: automated night attack (is_night=1, time\u2193, volume\u2191)"
+  ]
+}
